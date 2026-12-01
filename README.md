@@ -37,7 +37,9 @@ occasionally become a project of its own.
 
 ## GitHub activity
 
-[![Public GitHub contribution calendar for misa-stack](https://ghchart.rshah.org/319b83/misa-stack)](https://github.com/misa-stack#contribution-activity)
+[![GitHub contribution streak: total contributions, current streak, and longest streak](https://streak-stats.demolab.com/?user=misa-stack&theme=github-dark-blue&hide_border=true)](https://github.com/misa-stack#contribution-activity)
+
+[![Green GitHub contribution calendar showing daily activity over the past year](https://ghchart.rshah.org/2da44e/misa-stack)](https://github.com/misa-stack#contribution-activity)
 
 ## Away from the editor
 
