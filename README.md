@@ -8,28 +8,24 @@ Writing the code myself helps me understand it. I like having something I can
 run, measure, and take apart, whether that's a chess engine choosing a move or
 complex numbers turning into pixels.
 
-## What I'm building
+[![Mandelbrot set rendered in teal and gold, with the iteration formula z ← z² + c](assets/komplex-mandelbrot.png)](https://github.com/misa-stack/Komplex)
 
-### [Chess](https://github.com/misa-stack/chess)
+## Featured projects
 
-My own C++ chess engine, with legal move generation, position evaluation, and
-search. You can play through an SDL interface or communicate with the engine
-over UCI. It's where I explore how an algorithm decides which possibilities
-are worth looking at.
+| Project | What I built | Activity |
+| --- | --- | --- |
+| [**Chess**](https://github.com/misa-stack/chess) | A C++ engine with legal move generation, position evaluation, and search. Play through SDL or connect a GUI over UCI. | [![Chess last commit](https://img.shields.io/github/last-commit/misa-stack/chess?style=flat-square&color=1F7468)](https://github.com/misa-stack/chess/commits/main/) |
+| [**Komplex**](https://github.com/misa-stack/Komplex) | A Qt fractal explorer for Mandelbrot, Julia, Burning Ship, and Tricorn sets, with interactive views and lessons in Czech and English. | [![Komplex last commit](https://img.shields.io/github/last-commit/misa-stack/Komplex?style=flat-square&color=1F7468)](https://github.com/misa-stack/Komplex/commits/main/) |
+| [**Iron Duel**](https://github.com/misa-stack/iron-duel) | An SDL2 artillery game with destructible terrain, AI opponents, and verifiable match replays. Sometimes the ground underneath is the better target. | [![Iron Duel last commit](https://img.shields.io/github/last-commit/misa-stack/iron-duel?style=flat-square&color=1F7468)](https://github.com/misa-stack/iron-duel/commits/main/) |
+| [**OpenGL project**](https://github.com/misa-stack/1.-opengl-project) | C++ graphics experiments with GLFW and GLEW, from plotting points and lines to drawing wireframes. | [![OpenGL project last commit](https://img.shields.io/github/last-commit/misa-stack/1.-opengl-project?style=flat-square&color=1F7468)](https://github.com/misa-stack/1.-opengl-project/commits/main/) |
+| [**Zen Browser RPM**](https://github.com/misa-stack/rpm-build) | A GitHub Actions pipeline that builds Zen Browser from source and packages it for Fedora. | [![Zen Browser RPM build status](https://github.com/misa-stack/rpm-build/actions/workflows/build.yml/badge.svg)](https://github.com/misa-stack/rpm-build/actions/workflows/build.yml) |
 
-### [Komplex](https://github.com/misa-stack/Komplex)
+<details>
+<summary>See Iron Duel gameplay</summary>
 
-A C++ / Qt fractal explorer for Mandelbrot, Julia, Burning Ship, and Tricorn
-sets. Interactive views sit alongside explanations of the mathematics in
-English and Czech. I wanted to connect the equations with something you can
-zoom into and experiment with.
+[![Iron Duel gameplay with tanks on destructible terrain](https://raw.githubusercontent.com/misa-stack/iron-duel/main/docs/gameplay.png)](https://github.com/misa-stack/iron-duel)
 
-### [Iron Duel](https://github.com/misa-stack/iron-duel)
-
-A C++ artillery game with destructible terrain, AI opponents, and verifiable
-match replays. It brings together simulation, game logic, and the problem of
-teaching a tank where to aim. Sometimes the ground underneath is the better
-target.
+</details>
 
 ## Tools I use
 
@@ -38,6 +34,10 @@ target.
 Most of my personal projects revolve around C++, with Qt or SDL for the
 interface. My desktop runs Arch Linux with Hyprland, and configuring it can
 occasionally become a project of its own.
+
+## GitHub activity
+
+[![Public GitHub contribution calendar for misa-stack](https://ghchart.rshah.org/319b83/misa-stack)](https://github.com/misa-stack#contribution-activity)
 
 ## Away from the editor
 
