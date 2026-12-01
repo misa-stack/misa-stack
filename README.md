@@ -1,5 +1,10 @@
 # Hi, I'm Michal Krbec
 
+```console
+michal@arch ~ % cat ~/interests.txt
+C++  /  cybersecurity  /  algorithms  /  graphics
+```
+
 I study cybersecurity at SSPŠ in Prague and write C++. I like mathematics,
 algorithms, and finding out what happens underneath the interface. “How does
 that work?” has a habit of turning into another project.
@@ -8,9 +13,14 @@ Writing the code myself helps me understand it. I like having something I can
 run, measure, and take apart, whether that's a chess engine choosing a move or
 complex numbers turning into pixels.
 
-[![Mandelbrot set rendered in teal and gold, with the iteration formula z ← z² + c](assets/komplex-mandelbrot.png)](https://github.com/misa-stack/Komplex)
+<p align="center">
+  <img src="assets/dancing-neko.gif" width="162" height="124" alt="Pink-haired anime girl with cat ears dancing">
+  <img src="assets/ha-ha.gif" width="124" height="124" alt="Dark-haired anime girl with cat ears tugging on her hoodie strings">
+</p>
 
-## Featured projects
+## `~/projects`
+
+[![Mandelbrot set rendered in teal and gold, with the iteration formula z ← z² + c](assets/komplex-mandelbrot.png)](https://github.com/misa-stack/Komplex)
 
 | Project | What I built | Activity |
 | --- | --- | --- |
@@ -27,27 +37,32 @@ complex numbers turning into pixels.
 
 </details>
 
-## Tools I use
+## `~/toolchain`
 
-**C++ · C# · Bash · Qt · SDL · Git · Arch Linux**
+```bash
+languages=('C++' 'C#' Bash)
+frameworks=(Qt SDL)
+desktop=('Arch Linux' Hyprland)
+version_control=Git
+```
 
 Most of my personal projects revolve around C++, with Qt or SDL for the
 interface. My desktop runs Arch Linux with Hyprland, and configuring it can
 occasionally become a project of its own.
 
-## GitHub activity
+## `~/github-activity`
 
 [![GitHub contribution streak: total contributions, current streak, and longest streak](https://streak-stats.demolab.com/?user=misa-stack&theme=github-dark-blue&hide_border=true)](https://github.com/misa-stack#contribution-activity)
 
 [![Green GitHub contribution calendar showing daily activity over the past year](https://ghchart.rshah.org/2da44e/misa-stack)](https://github.com/misa-stack#contribution-activity)
 
-## Away from the editor
+## `~/away-from-the-editor`
 
 I help choose components, assemble hardware, and write code for FPV systems
 at Lex Defensio Initiative. Outside that, I play strategy games and train
 Latin and ballroom dance.
 
-## Find me
+## `~/contact`
 
 [Portfolio](https://misa.is-a.dev) ·
 [Email](mailto:misamichal.k@gmail.com) ·
