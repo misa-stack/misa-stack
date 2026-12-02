@@ -5,7 +5,7 @@
   <a href="https://git.io/streak-stats">
     <img width="58%" align="middle" src="https://streak-stats.demolab.com?user=misa-stack&theme=meta-dark&date_format=M%20j%5B%2C%20Y%5D&background=24%2C170F41%2C07209A&border=000000&stroke=5032EB&ring=5032EB&fire=5032EB" alt="GitHub Streak">
   </a>
-  <img src="assets/ha-ha-transparent.gif" width="16%" align="middle" alt="Dark-haired anime girl with cat ears tugging on her hoodie strings">
+  <img src="assets/giphy.webp" width="16%" align="middle" alt="Dark-haired anime girl with cat ears tugging on her hoodie strings">
 </p>
 
 ## `~/projects`
